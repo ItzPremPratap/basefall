@@ -1,0 +1,18 @@
+# Project place file
+/SuperFPS.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+sourcemap.json
+*.rbxl
+
+/Packages
+/ServerPackages
+/wally.lock
+
+/CLAUDE.md
+/.claude
+/.vscode
+/.mcp.json
